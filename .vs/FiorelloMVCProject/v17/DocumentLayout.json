@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\areas\\admin\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\areas\\admin\\views\\slider\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\viewsmodel\\product\\productimagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\viewsmodel\\product\\productimagevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\viewsmodel\\product\\productcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\viewsmodel\\product\\productcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\viewsmodel\\product\\productdetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\viewsmodel\\product\\productdetailvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\viewsmodel\\product\\productupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\viewsmodel\\product\\productupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|c:\\users\\acern\\desktop\\cart\\slideredit_blogcreate\\fiorellomvcproject\\viewsmodel\\product\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465F1D0C-B3A0-46B8-9BD1-344B3DA025D2}|FiorelloMVCProject\\FiorelloMVCProject.csproj|solutionrelative:fiorellomvcproject\\viewsmodel\\product\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductVM.cs",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\ViewsModel\\Product\\ProductVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductVM.cs",
+              "RelativeToolTip": "FiorelloMVCProject\\ViewsModel\\Product\\ProductVM.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T21:07:49.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "RelativeToolTip": "FiorelloMVCProject\\Areas\\Admin\\Views\\Slider\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAD0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T21:01:09.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductUpdateVM.cs",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\ViewsModel\\Product\\ProductUpdateVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductUpdateVM.cs",
+              "RelativeToolTip": "FiorelloMVCProject\\ViewsModel\\Product\\ProductUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T20:51:42.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAE4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T20:42:15.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Services\\ProductService.cs",
+              "RelativeToolTip": "FiorelloMVCProject\\Services\\ProductService.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAjwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:23:59.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAiwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T18:23:00.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "FiorelloMVCProject\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T18:22:44.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "FiorelloMVCProject\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:22:25.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "FiorelloMVCProject\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAewGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:08:14.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductCreateVM.cs",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\ViewsModel\\Product\\ProductCreateVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductCreateVM.cs",
+              "RelativeToolTip": "FiorelloMVCProject\\ViewsModel\\Product\\ProductCreateVM.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAIBQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:22:31.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductDetailVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductDetailVM.cs",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\ViewsModel\\Product\\ProductDetailVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductDetailVM.cs",
+              "RelativeToolTip": "FiorelloMVCProject\\ViewsModel\\Product\\ProductDetailVM.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:27:28.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductImageVM.cs",
+              "DocumentMoniker": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductImageVM.cs",
+              "RelativeDocumentMoniker": "FiorelloMVCProject\\ViewsModel\\Product\\ProductImageVM.cs",
+              "ToolTip": "C:\\Users\\acern\\Desktop\\cart\\SliderEdit_BlogCreate\\FiorelloMVCProject\\ViewsModel\\Product\\ProductImageVM.cs",
+              "RelativeToolTip": "FiorelloMVCProject\\ViewsModel\\Product\\ProductImageVM.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAMBcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T18:21:55.873Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

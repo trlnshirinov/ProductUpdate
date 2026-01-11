@@ -1,0 +1,66 @@
+﻿<div id="content">
+    <div id="content-header">
+        <div id="breadcrumb">
+            <a href="#" title="Go to Home" class="tip-bottom">
+                <i class="icon-home"></i> Home
+            </a>
+            <a href="#" class="current">Dashboard</a>
+        </div>
+        <h1>Dashboard</h1>
+    </div>
+
+    <div class="container-fluid">
+        <hr>
+
+        <div class="row-fluid">
+
+            <div class="span3">
+                <a href="@Url.Action("Index", "Category", new { area = "Admin" })" class="quick-button">
+                    <i class="icon-signal"></i>
+                    <p>Category</p>
+                </a>
+            </div>
+
+            <div class="span3">
+                <a href="@Url.Action("Index", "Slider", new { area = "Admin" })" class="quick-button">
+                    <i class="icon-inbox"></i>
+                    <p>Slider</p>
+                </a>
+            </div>
+
+            <div class="span3">
+                <a href="@Url.Action("Index", "SliderInfo", new { area = "Admin" })" class="quick-button">
+                    <i class="icon-th"></i>
+                    <p>Slider Info</p>
+                </a>
+            </div>
+
+            <div class="span3">
+                <a href="@Url.Action("Index", "Blog", new { area = "Admin" })" class="quick-button">
+                    <i class="icon-fullscreen"></i>
+                    <p>Blog</p>
+                </a>
+            </div>
+
+        </div>
+
+        <div class="row-fluid" style="margin-top:20px;">
+
+            <div class="span3">
+                <a href="@Url.Action("Index", "Product", new { area = "Admin" })" class="quick-button">
+                    <i class="icon-th-list"></i>
+                    <p>Product</p>
+                </a>
+            </div>
+
+            <div class="span3">
+                <a href="@Url.Action("Index", "Expert", new { area = "Admin" })" class="quick-button">
+                    <i class="icon-tint"></i>
+                    <p>Expert</p>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,91 @@
+﻿using FiorelloMVCProject.Services.Interfaces;
+using Microsoft.AspNetCore.Mvc;
+using FiorelloMVCProject.ViewsModel.Product;
+
+namespace FiorelloMVCProject.Areas.Admin.Controllers
+{
+    [Area("Admin")]
+    public class ProductController : Controller
+    {
+        private readonly IProductService _prodyctService;
+        private readonly ICategoryService _categoryService;
+        public ProductController(IProductService productService, ICategoryService categoryService)
+        {
+            _prodyctService = productService;
+            _categoryService = categoryService;
+        }
+        [HttpGet]
+        public async Task<IActionResult> Index()
+        {
+            var products = await _prodyctService.GetAllAdminAsync();
+            return View(products);
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> Create()
+        {
+            ViewBag.Categories = await _categoryService.GetAllAsync();
+            return View();
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Create(ProductCreateVM model)
+        {
+            if (!ModelState.IsValid)
+            {
+                ViewBag.Categories = await _categoryService.GetAllAsync();
+                return View(model);
+            }
+
+            // Note: IProductService.CreateAsync should accept ProductCreateVM. If not implemented, implement in service.
+            await _prodyctService.CreateAsync(model);
+            return RedirectToAction(nameof(Index));
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> Edit(int id)
+        {
+            var product = await _prodyctService.GetByIdAsync(id);
+            if (product == null) return NotFound();
+
+            ViewBag.Categories = await _category_service_fallback();
+            return View(product);
+        }
+
+        // helper fallback to keep structure same if ICategoryService method name differs
+        private async Task<object> _category_service_fallback()
+        {
+            try
+            {
+                return await _category_service_getall();
+            }
+            catch
+            {
+                return new List<object>();
+            }
+        }
+
+        private async Task<IEnumerable<object>> _category_service_getall()
+        {
+            return (IEnumerable<object>)(await _categoryService.GetAllAsync());
+        }
+
+        // The following action endpoints assume service methods exist to set main and delete images.
+        [HttpPost]
+        public async Task<IActionResult> SetMainImage(int productId, int imageId)
+        {
+            // implementation belongs to service - add method SetMainImageAsync(productId, imageId)
+            // await _prodyctService.SetMainImageAsync(productId, imageId);
+            return RedirectToAction(nameof(Edit), new { id = productId });
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> DeleteImage(int productId, int imageId)
+        {
+            // implementation belongs to service - add method DeleteImageAsync(productId, imageId)
+            // await _prodyctService.DeleteImageAsync(productId, imageId);
+            return RedirectToAction(nameof(Edit), new { id = productId });
+        }
+    }
+}

@@ -1,0 +1,76 @@
+﻿@model FiorelloMVCProject.ViewsModel.Product.ProductCreateVM
+
+@{
+    ViewBag.Title = "Create Product";
+    var categoriesSelect = new SelectList((IEnumerable<dynamic>)ViewBag.Categories, "Id", "Name");
+}
+
+<div id="content">
+    <div id="content-header">
+        <div id="breadcrumb">
+            <a href="#" title="Go to Home" class="tip-bottom">
+                <i class="icon-home"></i> Home
+            </a>
+            <a href="#" class="current">Create Product</a>
+        </div>
+        <h1>Create Product</h1>
+    </div>
+
+    <div class="container-fluid">
+        <hr />
+        <div class="row-fluid">
+            <div class="span12">
+                <div class="widget-box">
+                    <div class="widget-title">
+                        <span class="icon"><i class="icon-th"></i></span>
+                        <h5>Create Product</h5>
+                    </div>
+                    <div class="widget-content nopadding">
+                        <form asp-action="Create" method="post" enctype="multipart/form-data" class="form-horizontal">
+                            <div class="control-group">
+                                <label class="control-label">Name</label>
+                                <div class="controls">
+                                    <input asp-for="Name" class="span11" />
+                                    <span asp-validation-for="Name" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="control-group">
+                                <label class="control-label">Description</label>
+                                <div class="controls">
+                                    <textarea asp-for="Description" class="span11"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="control-group">
+                                <label class="control-label">Price</label>
+                                <div class="controls">
+                                    <input asp-for="Price" class="span11" />
+                                </div>
+                            </div>
+
+                            <div class="control-group">
+                                <label class="control-label">Category</label>
+                                <div class="controls">
+                                    <select asp-for="CategoryId" asp-items="@(categoriesSelect)" class="span11"></select>
+                                </div>
+                            </div>
+
+                            <div class="control-group">
+                                <label class="control-label">Images</label>
+                                <div class="controls">
+                                    <input type="file" name="Photos" multiple class="span11" />
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-success">Create</button>
+                                <a asp-action="Index" class="btn">Back</a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
